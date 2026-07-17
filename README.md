@@ -12,7 +12,7 @@ A tiny Under Console chess engine written in Python.
 ## Run
 
 ```bash
-python chess.py
+python chess_engin.py
 ```
 
 ## Purpose
