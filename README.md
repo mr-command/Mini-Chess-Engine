@@ -1,6 +1,6 @@
 # Mini Chess Engine ♟️
 
-A tiny chess engine written in Python.
+A tiny Under Console chess engine written in Python.
 
 ## Features
 
